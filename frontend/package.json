@@ -13,14 +13,14 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "prettier": "^3.10.3",
     "typescript": "^7.1.2",
-    "vite": "^8.4.4"
+    "vite": "^8.4.6"
   },
   "dependencies": {
     "@turf/circle": "^7.5.1",
-    "chart.js": "^4.6.3",
-    "maplibre-gl": "^6.22.0"
+    "chart.js": "^4.6.4",
+    "maplibre-gl": "^6.23.1"
   }
 }
